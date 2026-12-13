@@ -1,0 +1,10 @@
+﻿Generated_Source/
+codegentemp/
+CortexM3/
+*.cycdx
+*.cyfit
+*.rpt
+*.lst
+*.map
+*.hex
+*.elf
